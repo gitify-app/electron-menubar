@@ -221,6 +221,12 @@ jobs:
               libayatana-appindicator3-1
       # Heavy DEs (KDE, Cinnamon, Budgie) pull hundreds of MB of packages;
       # cache them by package set so subsequent runs skip the download.
+      # Held at v1.6.3: v2.0.0 aborts the whole restore when a cached package's
+      # maintainer script or one of its registered alternatives cannot be
+      # replayed outside dpkg (e.g. iio-sensor-proxy.preinst,
+      # smartmontools.preinst, /usr/share/sounds/sf3/default-GM.sf3). v1 ran
+      # those scripts with `|| true` and never re-registered alternatives.
+      # Renovate is held below 2.x in renovate.json until that is fixed.
       # execute_install_scripts: true is required because the DE setup
       # depends on postinstall hooks like glib-compile-schemas — without
       # it the cached restore leaves gsettings schemas uncompiled and
@@ -228,7 +234,7 @@ jobs:
       # 'com.solus-project.budgie-panel' is not installed".
       - name: Install desktop environment (cached)
         if: matrix.cache_apt
-        uses: awalsh128/cache-apt-pkgs-action@v2.0.0
+        uses: awalsh128/cache-apt-pkgs-action@v1.6.3
         with:
           packages: ${{ matrix.apt }}
           version: '1.0'

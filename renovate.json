@@ -15,6 +15,11 @@
       "description": "Give Electron updates a distinct scope so release-please can include them in the changelog.",
       "matchPackageNames": ["electron"],
       "semanticCommitScope": "deps-core"
+    },
+    {
+      "description": "awalsh128/cache-apt-pkgs-action v2 aborts cached restores that v1 tolerated (maintainer scripts and alternatives that cannot run outside dpkg). Hold at 1.x until the restore regressions are fixed upstream.",
+      "matchPackageNames": ["awalsh128/cache-apt-pkgs-action"],
+      "allowedVersions": "<2.0.0"
     }
   ]
 }
