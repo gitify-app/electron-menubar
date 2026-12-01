@@ -247,6 +247,16 @@ jobs:
       - name: Compile glib schemas after cache restore
         if: matrix.cache_apt
         run: sudo glib-compile-schemas /usr/share/glib-2.0/schemas/
+      # cache-apt-pkgs-action only archives packages that apt newly installed
+      # when the cache was seeded. A dependency that was already present in
+      # the runner image at that point is never cached, so a later image
+      # refresh that drops it leaves Cinnamon unable to start its GObject
+      # typelibs ("cinnamon: error while loading shared libraries:
+      # libjson-glib-1.0.so.0"). Install it explicitly so the job no longer
+      # depends on the base image or the cached set carrying it.
+      - name: Install Cinnamon runtime libraries
+        if: matrix.de == 'cinnamon'
+        run: sudo apt-get install -y --no-install-recommends libjson-glib-1.0-0
       - name: Install desktop environment (uncached)
         if: '!matrix.cache_apt'
         env:
