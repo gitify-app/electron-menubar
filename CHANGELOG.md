@@ -2,6 +2,20 @@
 
 All notable changes to this project will be documented in this file. Releases are managed by [release-please](https://github.com/googleapis/release-please) from [Conventional Commits](https://www.conventionalcommits.org/).
 
+## [11.1.4](https://github.com/gitify-app/electron-menubar/compare/v11.1.3...v11.1.4) (2026-12-13)
+
+
+### 🐛 Bug Fixes
+
+* **visual:** install libjson-glib for Cinnamon ([#361](https://github.com/gitify-app/electron-menubar/issues/361)) ([7c9d7e8](https://github.com/gitify-app/electron-menubar/commit/7c9d7e8e49b51dde4b1508785449a1bc0d55ad6c))
+
+
+### 📦 Dependency Updates (Core)
+
+* **deps-core:** update electron to v45.4.1 ([#344](https://github.com/gitify-app/electron-menubar/issues/344)) ([b492108](https://github.com/gitify-app/electron-menubar/commit/b492108d2fcff174fcf507d76ffdac37542e2dae))
+* **deps-core:** update electron to v45.5.0 ([#355](https://github.com/gitify-app/electron-menubar/issues/355)) ([653b41a](https://github.com/gitify-app/electron-menubar/commit/653b41a94b3b781cf0b913f55e4fea42f5a6dcf0))
+* **deps-core:** update electron to v45.7.0 ([#364](https://github.com/gitify-app/electron-menubar/issues/364)) ([e0bb852](https://github.com/gitify-app/electron-menubar/commit/e0bb8529ae08865c3014a55f49465bbc38153928))
+
 ## [11.1.3](https://github.com/gitify-app/electron-menubar/compare/v11.1.2...v11.1.3) (2026-11-09)
 
 
