@@ -192,8 +192,8 @@ importers:
         specifier: 6.0.5
         version: 6.0.5
       electron:
-        specifier: 45.5.0
-        version: 45.5.0
+        specifier: 45.7.0
+        version: 45.7.0
       oxfmt:
         specifier: 0.82.0
         version: 0.82.0
@@ -805,8 +805,8 @@ packages:
       oxc-resolver:
         optional: true
 
-  electron@45.5.0:
-    resolution: {integrity: sha512-rBQ0Czu1Qrtrs6Fygq7Qtfcgkhpt79SylMkaFb1AhtXItdxh0Wq3ERQoPfBYECYf+FxptAiXKCZ7p+H/39CWIA==}
+  electron@45.7.0:
+    resolution: {integrity: sha512-NLIUxheb2Q0rw7f046PrNmL/ZcS16PVq3baFNS2qBkfnvB6W2KQc6vYxaUlbmWHHlQI7zagLGajCxzaXRwCxxw==}
     engines: {node: '>= 22.12.0'}
     hasBin: true
 
@@ -1493,7 +1493,7 @@ snapshots:
 
   dts-resolver@3.0.0: {}
 
-  electron@45.5.0:
+  electron@45.7.0:
     dependencies:
       '@electron-internal/extract-zip': 1.0.10
       '@electron/get': 5.1.0
