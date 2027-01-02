@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. Releases are managed by [release-please](https://github.com/googleapis/release-please) from [Conventional Commits](https://www.conventionalcommits.org/).
 
+## [11.1.5](https://github.com/gitify-app/electron-menubar/compare/v11.1.4...v11.1.5) (2027-01-02)
+
+
+### 📦 Dependency Updates (Core)
+
+* **deps-core:** update electron to v45.8.3 ([#377](https://github.com/gitify-app/electron-menubar/issues/377)) ([060272d](https://github.com/gitify-app/electron-menubar/commit/060272dcd3c4139eb3aac5b8e20e96acce4874bb))
+
 ## [11.1.4](https://github.com/gitify-app/electron-menubar/compare/v11.1.3...v11.1.4) (2026-12-13)
 
 
